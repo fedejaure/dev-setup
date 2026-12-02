@@ -1,6 +1,6 @@
 ---
 - name: Prepare Docker in Docker
-  hosts: otacon
+  hosts: ubuntu
   tasks:
     - name: Create /etc/docker.
       ansible.builtin.file:
