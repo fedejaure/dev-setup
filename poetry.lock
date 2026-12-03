@@ -1571,14 +1571,14 @@ wcmatch = ">=8.1.2"
 
 [[package]]
 name = "molecule-plugins"
-version = "26.7.15"
+version = "26.11.0"
 description = "Molecule Plugins"
 optional = false
 python-versions = ">=3.10"
 groups = ["test"]
 files = [
-    {file = "molecule_plugins-26.7.15-py3-none-any.whl", hash = "sha256:191dfa7fd965c637e3b61d0929f2fb741f0df1181a250df62eca3657b1182794"},
-    {file = "molecule_plugins-26.7.15.tar.gz", hash = "sha256:df4cab8d9e13ed448fc33d72af1fbae54883e9255a42c021ae7e875dfd3374c1"},
+    {file = "molecule_plugins-26.11.0-py3-none-any.whl", hash = "sha256:513808288b7027c465b124e66a2a31002c7c907b2fea9002f63ee90bb2d0ef84"},
+    {file = "molecule_plugins-26.11.0.tar.gz", hash = "sha256:194be2c43d950545cc699ab19f1a55b26853809e6e8c855ea1a42edacf5c7ee7"},
 ]
 
 [package.dependencies]
@@ -2958,4 +2958,4 @@ dev = ["doc8", "flake8", "flake8-import-order", "rstcheck[sphinx]", "ruff", "sph
 [metadata]
 lock-version = "2.1"
 python-versions = "<3.15,>=3.14"
-content-hash = "fe81f1496824be43c5c631b8f21e2281a1379f30e9118003b29eeb7df4ac2b01"
+content-hash = "74852a8c21db02e45c75b54242f95bf9728705674e82810e7aab8efafb8e2747"
