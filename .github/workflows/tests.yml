@@ -43,7 +43,7 @@ jobs:
     strategy:
       matrix:
         distro:
-          - debian11
+          - debian12
       fail-fast: true
     steps:
       - uses: actions/checkout@v7.0.1
