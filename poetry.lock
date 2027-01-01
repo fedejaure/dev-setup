@@ -1584,14 +1584,14 @@ mkdocs = ">=1.4.1"
 
 [[package]]
 name = "molecule"
-version = "26.11.1"
+version = "26.12.0"
 description = "Molecule aids in the development and testing of Ansible roles"
 optional = false
 python-versions = ">=3.11"
 groups = ["test"]
 files = [
-    {file = "molecule-26.11.1-py3-none-any.whl", hash = "sha256:dcd147fb60bb66c060e0bf6a3eaa18f34433a18254a6f56f25ac254fb7980f64"},
-    {file = "molecule-26.11.1.tar.gz", hash = "sha256:34035f2852f1c0461539051ec1dd2398492c1e4f370ba507b81a781f322e4147"},
+    {file = "molecule-26.12.0-py3-none-any.whl", hash = "sha256:4dc536b27e5a44b8ff3fbbb56035402cbbd6cf16da8d96f03969b4d4b8985fde"},
+    {file = "molecule-26.12.0.tar.gz", hash = "sha256:da1121b573ca78643888ba79d73b2251fba7c1e6b038357972af4062fd987362"},
 ]
 
 [package.dependencies]
@@ -2996,4 +2996,4 @@ dev = ["doc8", "flake8", "flake8-import-order", "rstcheck[sphinx]", "ruff", "sph
 [metadata]
 lock-version = "2.1"
 python-versions = "<3.15,>=3.14"
-content-hash = "7aac17f8b0c69a649e0a86bfaa427296a094237d76e439d45588e2bf72de8158"
+content-hash = "eea56a9128404a24a77e03b9cd0c6b1a511d38d213e7e2d279cd344a688cfcf9"
