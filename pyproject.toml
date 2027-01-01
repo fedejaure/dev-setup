@@ -30,7 +30,7 @@ molecule-plugins = {extras = ["docker"], version = "^26.11.0"}
 
 [tool.poetry.group.lint.dependencies]
 isort = "^9.0.2"
-black = "^26.10.1"
+black = "^26.12.0"
 ruff = "^0.17.6"
 yamllint = "^1.38.0"
 ansible-lint = {version = "^26.11.1", markers = "platform_system != 'Windows'"}
